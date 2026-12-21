@@ -10,7 +10,7 @@ RefSheet turns character notes and reference photos into a ZIP file for an image
 4. Choose **Classic black** and one variation.
 5. Select **Download zip**.
 
-Open the archive and check `prompt.txt` for your character details.
+Extract the ZIP file. Open the folder named for your character and check `prompt.txt` for the details you entered.
 
 ## Features
 
