@@ -1,28 +1,35 @@
 # RefSheet
 
-Web app for building professional character reference sheets. Download a zip you can drop into any image model.
+RefSheet turns character notes and reference photos into a ZIP file for an image generator. Preview the layout in your browser before you export.
 
-**Live:** https://chicksonspeed.github.io/refsheet/
+## Quick start
+
+1. Open [RefSheet](https://chicksonspeed.github.io/refsheet/).
+2. Enter a character name under **Identity**.
+3. Select appearance tags and add a reference photo.
+4. Choose **Classic black** and one variation.
+5. Select **Download zip**.
+
+Open the archive and check `prompt.txt` for your character details.
 
 ## Features
 
-- Live proof of the actual sheet layout (sidebar, photos 01–03, FRONT | LEFT | RIGHT | BACK turnaround, details) that updates as you type
-- Three formats — Classic black, Clean white, Story 9:16 — previewed exactly as chosen
-- 8 tag groups (same as the Telegram bot): body, skin, hair, eyes, face, look, wardrobe, vibe — plus your own custom tags in every group
-- Height in cm or ft/in, weight in kg or lbs (converted for the prompt)
-- Drag & drop up to 4 reference photos; color palette extracted from them
-- Likeness strength, 1–3 variations, blank-text and turnaround-only options
-- Batch: multiple characters as tabs, one zip
-- Drafts autosave in your browser (photos are never stored or uploaded)
-- Prompt tab, Copy & open Grok, native Share on mobile
+- **Layouts.** Preview Classic black, Clean white or Story 9:16.
+- **References.** Add up to four photos per character and extract a color palette.
+- **Batch export.** Put multiple characters in one ZIP file.
 
-## Usage
+![RefSheet identity fields and live sheet preview](docs/screenshots/refsheet.png)
 
-1. Fill in identity, tap tags (or add your own), drop in 1–4 photos
-2. Pick format, likeness and variations
-3. **Download zip** — `prompt.txt` + `photos/` (+ `palette.txt`)
-4. A popup gives you a ready-made prompt — upload the zip as-is to ChatGPT (recommended), paste, send. Or drop the contents into Grok, Flux, Midjourney, etc. — or into the Grok skill (Path A)
+## Use the prompt
 
-## Repo
+For example, select **Story 9:16** for a vertical sheet. Check the preview before you download.
 
-https://github.com/chicksonspeed/refsheet
+If you select multiple variations, look for `prompt_v1.txt` and the other numbered prompts. Paste a prompt into your image generator. Add the matching files from `photos/` as references.
+
+If you see **Zip library failed to load**, check your connection and reload the page. RefSheet loads JSZip from a content delivery network.
+
+## Privacy
+
+RefSheet saves draft details in your browser. Add your photos again after you reload. Review the photos and prompt before you share an archive with another service.
+
+[Source repository](https://github.com/chicksonspeed/refsheet)
